@@ -63,3 +63,7 @@ PUBLIC_SENTRY_DSN="https://0ae0831ed86b9209a84f801099715397@o4508266099703808.in
 4. Run `bun run build`. This will take some time, but once done, it'll produce a `build/` folder. There may be some warnings - ignore them.
 5. To start the server, `node build`. It will start listening on port 3000 (this can be changed with the `PORT` env var at runtime).
 6. Setup your reverse proxy, and you're good to go! Have the WM log in to assign permissions to any other developers. WM, ATM, DATM, TA, and all training staff will have their roles autoassigned by VATUSA.
+
+*Another note: Scheddy is still under active development. Check back often for updates, and to update simply `git pull` then `bun run build` and it will make you a new bundle.*
+
+*Ideas? Feedback? Issues? GitHub Issues is your friend, we're always listening!*

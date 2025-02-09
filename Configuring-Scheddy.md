@@ -27,7 +27,7 @@ If you wish to change one of these, you must rebuild the bundle with `bun run bu
 | `SMTP_EMAIL_FROM` | Yes | The contents of the From header for emails. | `Name To Show <email_to@send.from>` |
 | `API_MASTER_KEY` | Yes | A randomly generated secret key to use for the API. | `GENERATE_YOUR_OWN_YOU_HAVE_BEEN_WARNED` |
 | `BASE_URL` | Yes | The public base URL **WITH A SLASH AT THE END** of your Scheddy instance. | `https://scheddy.ztlartcc.org/` |
-| `PUBLIC_SENTRY_DSN` | Yes | Sentry DSN for error reporting. Help make Scheddy better - please use ours! | `https://0ae0831ed86b9209a84f801099715397@o4508266099703808.ingest.us.sentry.io/4508266101080064`
+| `PUBLIC_SENTRY_DSN` | Yes | Sentry DSN for error reporting. Help make Scheddy better - please use ours! | `https://ce463d975d42f1a39ec94cbf87405e46@sentry.coredoes.dev/2`
 
 > [!NOTE]
 > We rely on Sentry to get issue reports outside of ZTL. We would greatly appreciate if you use our sentry DSN, so that we get reports of any errors that pop up.
